@@ -25,6 +25,8 @@ Una vez cargada la aplicación web en tu navegador (Guiar de instalación: ):
 > * Editar o eliminar productos
 > * Registrar movimientos
 > * Consultar historial o reportes
+> * Ocultar formulario(oculta los formulario de las opciones anteriores ya que se muestran por encima del inventario)
+> * Cerrar sesión volverás al formulario de inicio de sesión)
 
 
 ***
@@ -42,3 +44,5 @@ Una vez cargada la aplicación web en tu navegador (Guiar de instalación: ):
 > * Ver productos
 > * Agregar un producto
 > * Registrar movimientos
+> * Ocultar formulario(oculta los formulario de las opciones anteriores ya que se muestran por encima del inventario)
+> * Cerrar sesión volverás al formulario de inicio de sesión)
