@@ -27,7 +27,7 @@
 1. Una vez descargado abre NetBeans.
 1. Abre el proyecto y ejecuta con "Run"
 1. Esto compilará y desplegará el sistema en GlassFish.
-1. Abre el navegador: http://localhost:8080/programa_prueba/
+1. se abrirá el sistema en tu navegador
 
 
 
