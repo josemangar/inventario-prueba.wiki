@@ -12,6 +12,17 @@ Una vez cargada la aplicación web en tu navegador (Guiar de instalación: ):
 
 ### Para Admin:
 1. inicia sesión con usuario y contraseña:
+> usuario: admin
+> Contraseña: 123
+1. Una vez dentro podrás:
+> * ver el inventario(al principio vacío hasta agregar productos)
+> usar el menú lateral para:
+> * Ver productos
+> * Agregar un producto
+> * Editar o eliminar productos
+> * Registrar movimientos
+> * Consultar historial o reportes
+
 
 ***
 
