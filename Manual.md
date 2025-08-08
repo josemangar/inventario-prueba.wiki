@@ -15,6 +15,8 @@ Una vez cargada la aplicación web en tu navegador (Guiar de instalación: ):
 > usuario: admin
 
 > Contraseña: 123
+
+
 1. Una vez dentro podrás:
 > * ver el inventario(al principio vacío hasta agregar productos)
 > usar el menú lateral para:
@@ -29,3 +31,14 @@ Una vez cargada la aplicación web en tu navegador (Guiar de instalación: ):
 
 ### Para usuario:
 1. inicia sesión con usuario y contraseña:
+> usuario: user
+
+> Contraseña: 123
+
+
+1. Una vez dentro podrás:
+> * ver el inventario(al principio vacío hasta agregar productos)
+> usar el menú lateral para:
+> * Ver productos
+> * Agregar un producto
+> * Registrar movimientos
