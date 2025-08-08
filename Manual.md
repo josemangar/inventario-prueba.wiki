@@ -2,7 +2,7 @@
 
 ***
 
-**Manual para el usuario**
+# Manual para el usuario
 
 Una vez cargada la aplicación web en tu navegador (Guiar de instalación: ):
 ## Como usar
